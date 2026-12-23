@@ -21,3 +21,5 @@
 ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ IWC & C+H AT ALL TIMES , -13 & 25+ DNI
 
 ![](https://komarev.com/ghpvc/?username=CORDYCEPSCONTROL&label=tent+visitors&style=bold&color=red)
+
+art credits to RI_AN_FENG on X
