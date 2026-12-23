@@ -1,8 +1,8 @@
-<img src="https://i.pinimg.com/736x/98/5f/29/985f29fc11bc71e4465ba01785e35748.jpg" />
+<img src="https://x.com/RI_AN_FENG/status/2115544229355438502?a=Dcf9-Cgi2R0DV5OWBtM&s=19" />
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⋆⊱༻𖥸༺⊰⋆
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀PERI / SOM
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀PIERROT / SOM
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀  ㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀⋆⊱༻𖥸༺⊰⋆
 
@@ -20,4 +20,4 @@
 
 ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ IWC & C+H AT ALL TIMES , -13 & 25+ DNI
 
-![](https://komarev.com/ghpvc/?username=CORDYCEPSCONTROL&label=knights&style=flat&color=blue)
+![](https://komarev.com/ghpvc/?username=CORDYCEPSCONTROL&label=tent+visitors&style=bold&color=red)
