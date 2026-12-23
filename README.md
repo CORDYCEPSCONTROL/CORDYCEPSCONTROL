@@ -1,4 +1,4 @@
-<img src="https://x.com/RI_AN_FENG/status/2115544229355438502?a=Dcf9-Cgi2R0DV5OWBtM&s=19" />
+<img src="https://cdn.phototourl.com/member/2026-12-23-ec92a39f-4dce-472d-98fd-fd6f9aee2103.jpg" />
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⋆⊱༻𖥸༺⊰⋆
 
@@ -6,9 +6,9 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀  ㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀⋆⊱༻𖥸༺⊰⋆
 
-⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ " once upon 
+⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ " until tomorrow , 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀ ⠀ ㅤ⠀⠀ ⠀ ⠀ ⠀a time ,, "
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀⠀ ⠀ ⠀ ⠀ ㅤ⠀⠀ ⠀ ⠀ ⠀my dearest <3 ,, "
 
 ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⋆⊱༻𖥸༺⊰⋆
 
@@ -16,7 +16,7 @@
 
 ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀ ⠀ ⠀ { 17 }
 
-<img src="https://i.pinimg.com/736x/84/0f/30/840f30ed0a6f0d49b855da23bcc1937b.jpg" alt="Story pin image"/>
+<img src="https://cdn.phototourl.com/member/2026-12-23-27503c33-3db7-464f-9771-6d25e45a849f.jpg"/>
 
 ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀ ⠀⠀⠀ ⠀ ⠀ IWC & C+H AT ALL TIMES , -13 & 25+ DNI
 
